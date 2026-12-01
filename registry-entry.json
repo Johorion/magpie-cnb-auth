@@ -1,0 +1,11 @@
+{
+  "package": "magpie-cnb-auth",
+  "name": "云原生构建 CNB",
+  "providers": [
+    "cnb"
+  ],
+  "summary": {
+    "en": "Device-code sign-in on cnb.cool with the month's AI Credit and identity badges on the card; models run over a CNBSESSION or your own relay.",
+    "zh": "浏览器设备码登录 cnb.cool，卡片显示当月 AI Credit 与认证徽章；模型通道是 CNBSESSION 或自建中继，DeepSeek / GLM / Kimi 都能跑。"
+  }
+}
